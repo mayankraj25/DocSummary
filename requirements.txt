@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+pypdf
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+tiktoken
+pypdfium2
